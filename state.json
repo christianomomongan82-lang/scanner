@@ -2,7 +2,7 @@
   "instruments": {
     "usa500idxusd": {
       "last_exit": null,
-      "last_processed_h4_bar_utc": "2026-12-01T18:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-02T18:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": {
         "entry": 7338.856,
@@ -17,8 +17,8 @@
     },
     "usatechidxusd": {
       "last_exit": null,
-      "last_processed_h4_bar_utc": "2026-12-01T18:00:00Z",
-      "last_processed_outcome": "SIGNAL_CREATED",
+      "last_processed_h4_bar_utc": "2026-12-02T18:00:00Z",
+      "last_processed_outcome": "NO_SIGNAL",
       "position": {
         "entry": 27496.554,
         "entry_time_utc": "2026-12-01T22:00:00Z",
