@@ -2,7 +2,7 @@
   "instruments": {
     "usa500idxusd": {
       "last_exit": null,
-      "last_processed_h4_bar_utc": "2026-11-30T22:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-01T18:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": {
         "entry": 7338.856,
@@ -17,9 +17,18 @@
     },
     "usatechidxusd": {
       "last_exit": null,
-      "last_processed_h4_bar_utc": "2026-11-30T22:00:00Z",
-      "last_processed_outcome": "NO_SIGNAL",
-      "position": null
+      "last_processed_h4_bar_utc": "2026-12-01T18:00:00Z",
+      "last_processed_outcome": "SIGNAL_CREATED",
+      "position": {
+        "entry": 27496.554,
+        "entry_time_utc": "2026-12-01T22:00:00Z",
+        "issue_url": "https://github.com/christianomomongan82-lang/scanner/issues/8",
+        "signal_bar_utc": "2026-12-01T18:00:00Z",
+        "signal_close_time_utc": "2026-12-01T22:00:00Z",
+        "signal_id": "R191-usatechidxusd-20261201T180000Z",
+        "sl": 26162.197,
+        "tp": 30165.268
+      }
     }
   },
   "schema_version": 1
