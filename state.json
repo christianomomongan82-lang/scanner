@@ -2,7 +2,7 @@
   "instruments": {
     "usa500idxusd": {
       "last_exit": null,
-      "last_processed_h4_bar_utc": "2026-12-10T22:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-11T18:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": {
         "entry": 7338.856,
@@ -26,7 +26,7 @@
         "sl": 26162.197,
         "tp": 30165.268
       },
-      "last_processed_h4_bar_utc": "2026-12-10T22:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-11T18:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": null
     }
