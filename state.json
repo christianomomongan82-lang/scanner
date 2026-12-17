@@ -11,7 +11,7 @@
         "sl": 6968.828,
         "tp": 8078.911999999998
       },
-      "last_processed_h4_bar_utc": "2026-12-17T10:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-17T14:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": null
     },
@@ -26,9 +26,18 @@
         "sl": 26162.197,
         "tp": 30165.268
       },
-      "last_processed_h4_bar_utc": "2026-12-17T10:00:00Z",
-      "last_processed_outcome": "NO_SIGNAL",
-      "position": null
+      "last_processed_h4_bar_utc": "2026-12-17T14:00:00Z",
+      "last_processed_outcome": "SIGNAL_CREATED",
+      "position": {
+        "entry": 27284.497,
+        "entry_time_utc": "2026-12-17T18:00:00Z",
+        "issue_url": "https://github.com/christianomomongan82-lang/scanner/issues/9",
+        "signal_bar_utc": "2026-12-17T14:00:00Z",
+        "signal_close_time_utc": "2026-12-17T18:00:00Z",
+        "signal_id": "R191-usatechidxusd-20261217T140000Z",
+        "sl": 25531.776,
+        "tp": 30789.938999999995
+      }
     }
   },
   "schema_version": 1
