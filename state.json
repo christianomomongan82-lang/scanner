@@ -11,7 +11,7 @@
         "sl": 6968.828,
         "tp": 8078.911999999998
       },
-      "last_processed_h4_bar_utc": "2026-12-16T18:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-16T22:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": null
     },
@@ -26,7 +26,7 @@
         "sl": 26162.197,
         "tp": 30165.268
       },
-      "last_processed_h4_bar_utc": "2026-12-16T18:00:00Z",
+      "last_processed_h4_bar_utc": "2026-12-16T22:00:00Z",
       "last_processed_outcome": "NO_SIGNAL",
       "position": null
     }
