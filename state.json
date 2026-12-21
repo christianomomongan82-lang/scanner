@@ -26,8 +26,8 @@
         "sl": 26162.197,
         "tp": 30165.268
       },
-      "last_processed_h4_bar_utc": "2026-12-20T18:00:00Z",
-      "last_processed_outcome": "NO_SIGNAL",
+      "last_processed_h4_bar_utc": "2026-12-21T02:00:00Z",
+      "last_processed_outcome": "IGNORED_ACTIVE_POSITION",
       "position": {
         "entry": 27284.497,
         "entry_time_utc": "2026-12-17T18:00:00Z",
